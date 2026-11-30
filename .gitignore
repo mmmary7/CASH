@@ -9,3 +9,7 @@ __pycache__/
 # Виртуальное окружение и настройки IDE
 .venv/
 .vscode/
+
+# Файлы .csv
+src/database/exports/
+*.csv
