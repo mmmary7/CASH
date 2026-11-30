@@ -90,7 +90,7 @@ CASH/
     ├── database/
     │   ├── schema.sql          # DDL-скрипт создания таблиц
     │   ├── init_db.py          # Создание локальной БД cash.db
-    │   └── seed_generator.py   # Генерация тестовых клиентов и транзакций
+    │   ├── seed_generator.py   # Генерация тестовых клиентов и транзакций
     │   └── export_csv.py       # Выгрузка таблиц из SQLite в CSV (для DataLens)
     ├── analytics/
     │   └── queries.sql         # SQL-запросы (JOIN, агрегации, оконные функции)
